@@ -6900,6 +6900,98 @@
           "sha256": "5d02c0bf7bf64ee61b4047a72e76d263778ed5cc8e623a4fc2de8cf6160eb40c"
         }
       ]
+    },
+    "2026-11-30-svodka": {
+      "version": 1,
+      "draftKey": "d4ac5ef969b5afaf69f2831c560c0998199fd904eb0d57160aa6100569b5071f",
+      "builtAt": "2026-11-30T07:12:29.815Z",
+      "media": {
+        "imageUrls": [
+          "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-11-30-svodka-1.jpg",
+          "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-11-30-svodka-2.jpg",
+          "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-11-30-svodka-3.jpg",
+          "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-11-30-svodka-4.jpg",
+          "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-11-30-svodka-5.jpg"
+        ],
+        "videoUrls": [
+          "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-11-30-svodka-1.mp4",
+          "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-11-30-svodka-2.mp4",
+          "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-11-30-svodka-3.mp4",
+          "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-11-30-svodka-4.mp4",
+          "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-11-30-svodka-5.mp4"
+        ],
+        "music": {
+          "composer": "Kevin MacLeod",
+          "piece": "Almost New",
+          "license": "CC BY 4.0",
+          "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1800008",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "Almost New — Kevin MacLeod (incompetech.com). CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/. Фрагмент обрезан и сведён с видео.",
+          "attributionRequired": true
+        }
+      },
+      "files": [
+        {
+          "relative": "images/2026-11-30-svodka-1.jpg",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-11-30-svodka-1.jpg",
+          "size": 152571,
+          "sha256": "fdf57b9156f3d2f9245704e69abf162b659df5e21d419c5c0475675051886f17"
+        },
+        {
+          "relative": "images/2026-11-30-svodka-2.jpg",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-11-30-svodka-2.jpg",
+          "size": 167177,
+          "sha256": "8539cb7cd9ab69b100505ccd9cdf44c9c2d7ba1ac5ea84578d6800b31a145c78"
+        },
+        {
+          "relative": "images/2026-11-30-svodka-3.jpg",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-11-30-svodka-3.jpg",
+          "size": 192902,
+          "sha256": "8ae2f6f30d5bd0443fb82efb5d145dc4f66b205e560924cfc73482c0d6deabb7"
+        },
+        {
+          "relative": "images/2026-11-30-svodka-4.jpg",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-11-30-svodka-4.jpg",
+          "size": 200726,
+          "sha256": "d14a45462724e2bf4fa6ae70eef6bff774e60f1db77489c0ab31a02978829cf2"
+        },
+        {
+          "relative": "images/2026-11-30-svodka-5.jpg",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-11-30-svodka-5.jpg",
+          "size": 166809,
+          "sha256": "e07a7a5d666039c534d4f043f46dbfcd891264efc133a329337598aac86250b2"
+        },
+        {
+          "relative": "images/2026-11-30-svodka-1.mp4",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-11-30-svodka-1.mp4",
+          "size": 225044,
+          "sha256": "79aab983cf1b50ec8eb9e492837c558f01f5bc6eb43029f6c03b26f79d961281"
+        },
+        {
+          "relative": "images/2026-11-30-svodka-2.mp4",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-11-30-svodka-2.mp4",
+          "size": 198627,
+          "sha256": "8301e8303adb9a192220e27b6495f9a8edf6b029209d9f09f5c55057070da003"
+        },
+        {
+          "relative": "images/2026-11-30-svodka-3.mp4",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-11-30-svodka-3.mp4",
+          "size": 222899,
+          "sha256": "8449db562803fde3a94a3449dafd929a1c5202e3f17d34f7a9f29a6e3f628307"
+        },
+        {
+          "relative": "images/2026-11-30-svodka-4.mp4",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-11-30-svodka-4.mp4",
+          "size": 237421,
+          "sha256": "70655f1bee3e7f8816199c04629e8b9d9b0d87c45e0101275ffcafbc7e11dd2e"
+        },
+        {
+          "relative": "images/2026-11-30-svodka-5.mp4",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-11-30-svodka-5.mp4",
+          "size": 207349,
+          "sha256": "8c769d9b0348b2a132dc9e3bf89bf3272338542bfa0774142579217994d9a525"
+        }
+      ]
     }
   }
 }
