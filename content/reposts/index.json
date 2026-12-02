@@ -5640,6 +5640,114 @@
           }
         }
       ]
+    },
+    "2026-12-02-svodka": {
+      "kind": "carousel_slides",
+      "sourceKey": "f62671c8c7d375d0d32d09cd879e0e03c5b790a62da39c8dd301aeef605f9a90",
+      "renderedAt": "2026-12-02T07:12:12.139Z",
+      "publicationStatus": "export_only",
+      "assets": [
+        {
+          "sourceUrl": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-12-02-svodka-1.jpg",
+          "file": "2026-12-02-svodka-1.jpg",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reposts/2026-12-02-svodka-1.jpg",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "b6eabb2696c1f2999b40d2d01d7a288982ff62891965b629cda66f59a5a2e1c7",
+          "geometry": {
+            "sourceWidth": 1080,
+            "sourceHeight": 1350,
+            "x": 60,
+            "y": 410,
+            "width": 960,
+            "height": 1200,
+            "outputWidth": 1080,
+            "outputHeight": 1920,
+            "sourceSha256": "b0dbc3e5fbdcd687653dc427d4b511f2ef5431b26db89d537ec2e274f2ce6da3",
+            "sha256": "b6eabb2696c1f2999b40d2d01d7a288982ff62891965b629cda66f59a5a2e1c7"
+          }
+        },
+        {
+          "sourceUrl": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-12-02-svodka-2.jpg",
+          "file": "2026-12-02-svodka-2.jpg",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reposts/2026-12-02-svodka-2.jpg",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "47f8de491d5763738d0d105e003bf890775ba16a66d63a35b78491c14dfc3b0b",
+          "geometry": {
+            "sourceWidth": 1080,
+            "sourceHeight": 1350,
+            "x": 60,
+            "y": 410,
+            "width": 960,
+            "height": 1200,
+            "outputWidth": 1080,
+            "outputHeight": 1920,
+            "sourceSha256": "a481c8b12a72cf68611d082d23d4f09a1a23f11ae79484fafffb8307091e1399",
+            "sha256": "47f8de491d5763738d0d105e003bf890775ba16a66d63a35b78491c14dfc3b0b"
+          }
+        },
+        {
+          "sourceUrl": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-12-02-svodka-3.jpg",
+          "file": "2026-12-02-svodka-3.jpg",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reposts/2026-12-02-svodka-3.jpg",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "72a24bce5348f62094337eeeaff2fcc14cc1535076825e8665c3fdb738dc8922",
+          "geometry": {
+            "sourceWidth": 1080,
+            "sourceHeight": 1350,
+            "x": 60,
+            "y": 410,
+            "width": 960,
+            "height": 1200,
+            "outputWidth": 1080,
+            "outputHeight": 1920,
+            "sourceSha256": "cc5745af01a3fbc86505b6913bbab1ede47be62c971d27533db20280e06c8fa2",
+            "sha256": "72a24bce5348f62094337eeeaff2fcc14cc1535076825e8665c3fdb738dc8922"
+          }
+        },
+        {
+          "sourceUrl": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-12-02-svodka-4.jpg",
+          "file": "2026-12-02-svodka-4.jpg",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reposts/2026-12-02-svodka-4.jpg",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "0093f903733bf520ebacfeefa75bfb71ed9139bd5ff7f29d1f23f10231cc1fb8",
+          "geometry": {
+            "sourceWidth": 1080,
+            "sourceHeight": 1350,
+            "x": 60,
+            "y": 410,
+            "width": 960,
+            "height": 1200,
+            "outputWidth": 1080,
+            "outputHeight": 1920,
+            "sourceSha256": "6434d2a9d6405728e931b006f6e465c85d5afc2daa3597c945995a8ec2a53920",
+            "sha256": "0093f903733bf520ebacfeefa75bfb71ed9139bd5ff7f29d1f23f10231cc1fb8"
+          }
+        },
+        {
+          "sourceUrl": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-12-02-svodka-5.jpg",
+          "file": "2026-12-02-svodka-5.jpg",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reposts/2026-12-02-svodka-5.jpg",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "3862f0d92b31b54f13369f6cff6af6d725a39c045f9013f883b180c2080a1283",
+          "geometry": {
+            "sourceWidth": 1080,
+            "sourceHeight": 1350,
+            "x": 60,
+            "y": 410,
+            "width": 960,
+            "height": 1200,
+            "outputWidth": 1080,
+            "outputHeight": 1920,
+            "sourceSha256": "eb802de763db7bb5a3efa3dcb074bca809b0cacd545c71e5788a823fa87b24b7",
+            "sha256": "3862f0d92b31b54f13369f6cff6af6d725a39c045f9013f883b180c2080a1283"
+          }
+        }
+      ]
     }
   }
 }

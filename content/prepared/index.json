@@ -6992,6 +6992,98 @@
           "sha256": "8c769d9b0348b2a132dc9e3bf89bf3272338542bfa0774142579217994d9a525"
         }
       ]
+    },
+    "2026-12-02-svodka": {
+      "version": 1,
+      "draftKey": "96ee5d963b8ed0950742bc2236621765c677af864bc982762a512f13c16e5c75",
+      "builtAt": "2026-12-02T07:12:12.140Z",
+      "media": {
+        "imageUrls": [
+          "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-12-02-svodka-1.jpg",
+          "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-12-02-svodka-2.jpg",
+          "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-12-02-svodka-3.jpg",
+          "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-12-02-svodka-4.jpg",
+          "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-12-02-svodka-5.jpg"
+        ],
+        "videoUrls": [
+          "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-12-02-svodka-1.mp4",
+          "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-12-02-svodka-2.mp4",
+          "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-12-02-svodka-3.mp4",
+          "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-12-02-svodka-4.mp4",
+          "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-12-02-svodka-5.mp4"
+        ],
+        "music": {
+          "composer": "Kevin MacLeod",
+          "piece": "Onion Capers",
+          "license": "CC BY 4.0",
+          "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1800023",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "Onion Capers — Kevin MacLeod (incompetech.com). CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/. Фрагмент обрезан и сведён с видео.",
+          "attributionRequired": true
+        }
+      },
+      "files": [
+        {
+          "relative": "images/2026-12-02-svodka-1.jpg",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-12-02-svodka-1.jpg",
+          "size": 128110,
+          "sha256": "b0dbc3e5fbdcd687653dc427d4b511f2ef5431b26db89d537ec2e274f2ce6da3"
+        },
+        {
+          "relative": "images/2026-12-02-svodka-2.jpg",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-12-02-svodka-2.jpg",
+          "size": 177255,
+          "sha256": "a481c8b12a72cf68611d082d23d4f09a1a23f11ae79484fafffb8307091e1399"
+        },
+        {
+          "relative": "images/2026-12-02-svodka-3.jpg",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-12-02-svodka-3.jpg",
+          "size": 148891,
+          "sha256": "cc5745af01a3fbc86505b6913bbab1ede47be62c971d27533db20280e06c8fa2"
+        },
+        {
+          "relative": "images/2026-12-02-svodka-4.jpg",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-12-02-svodka-4.jpg",
+          "size": 160574,
+          "sha256": "6434d2a9d6405728e931b006f6e465c85d5afc2daa3597c945995a8ec2a53920"
+        },
+        {
+          "relative": "images/2026-12-02-svodka-5.jpg",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-12-02-svodka-5.jpg",
+          "size": 204493,
+          "sha256": "eb802de763db7bb5a3efa3dcb074bca809b0cacd545c71e5788a823fa87b24b7"
+        },
+        {
+          "relative": "images/2026-12-02-svodka-1.mp4",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-12-02-svodka-1.mp4",
+          "size": 188883,
+          "sha256": "cd935e243a58724884835235d4cda498b1495fea3754005a61a2641171b58cfc"
+        },
+        {
+          "relative": "images/2026-12-02-svodka-2.mp4",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-12-02-svodka-2.mp4",
+          "size": 211445,
+          "sha256": "f72a2558831c5410ca82e38b68799c4a01eeaf81c1a7856641d68fec41a49f55"
+        },
+        {
+          "relative": "images/2026-12-02-svodka-3.mp4",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-12-02-svodka-3.mp4",
+          "size": 193188,
+          "sha256": "25daaa000df59f8747f35f0406180fa78c1737860e098f5867dfb56846bcf094"
+        },
+        {
+          "relative": "images/2026-12-02-svodka-4.mp4",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-12-02-svodka-4.mp4",
+          "size": 205490,
+          "sha256": "2c2ec4901d6a206e7a065ce8fc7d9b696bf4349aeb0b1e9da6dee3be02813ce3"
+        },
+        {
+          "relative": "images/2026-12-02-svodka-5.mp4",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/images/2026-12-02-svodka-5.mp4",
+          "size": 248568,
+          "sha256": "b8e5499585d568cef89d5add28da7bdd901d5171c261cbc26d812399295d2ab1"
+        }
+      ]
     }
   }
 }
