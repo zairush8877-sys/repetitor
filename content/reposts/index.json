@@ -4864,6 +4864,1038 @@
           }
         }
       ]
+    },
+    "2027-01-classic-01-practice": {
+      "kind": "reel_video",
+      "sourceKey": "a1bdeab486850ea922ad54190ab0aba130ad8d2add4b60b84a2c3019801e787a",
+      "renderedAt": "2026-12-31T23:16:45.313Z",
+      "publicationStatus": "export_only",
+      "assets": [
+        {
+          "sourceUrl": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reels/2027-01-classic-01-practice.mp4",
+          "file": "2027-01-classic-01-practice-full.mp4",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reposts/2027-01-classic-01-practice-full.mp4",
+          "width": 1080,
+          "height": 1920,
+          "mediaType": "VIDEO",
+          "mimeType": "video/mp4",
+          "sha256": "1dcecc5b3ad79d09cf6d0e6bfa6b7ad8971fc891e251661f8caff09aed4776a5",
+          "geometry": {
+            "sourceWidth": 1080,
+            "sourceHeight": 1920,
+            "outputWidth": 1080,
+            "outputHeight": 1920,
+            "x": 0,
+            "y": 0,
+            "width": 1080,
+            "height": 1920,
+            "scale": 1,
+            "sourceRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "targetRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "sourceSha256": "1dcecc5b3ad79d09cf6d0e6bfa6b7ad8971fc891e251661f8caff09aed4776a5",
+            "sha256": "1dcecc5b3ad79d09cf6d0e6bfa6b7ad8971fc891e251661f8caff09aed4776a5"
+          }
+        }
+      ]
+    },
+    "2027-01-classic-02-practice": {
+      "kind": "reel_video",
+      "sourceKey": "e0c0b887e0d5b045c272815df9c489895255824837ef03456c416295fd286374",
+      "renderedAt": "2026-12-31T23:16:45.316Z",
+      "publicationStatus": "export_only",
+      "assets": [
+        {
+          "sourceUrl": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reels/2027-01-classic-02-practice.mp4",
+          "file": "2027-01-classic-02-practice-full.mp4",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reposts/2027-01-classic-02-practice-full.mp4",
+          "width": 1080,
+          "height": 1920,
+          "mediaType": "VIDEO",
+          "mimeType": "video/mp4",
+          "sha256": "053c35f4efff4900c24b6362fd5d6345142d0b10627cf08eb7dd5cf188961dd3",
+          "geometry": {
+            "sourceWidth": 1080,
+            "sourceHeight": 1920,
+            "outputWidth": 1080,
+            "outputHeight": 1920,
+            "x": 0,
+            "y": 0,
+            "width": 1080,
+            "height": 1920,
+            "scale": 1,
+            "sourceRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "targetRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "sourceSha256": "053c35f4efff4900c24b6362fd5d6345142d0b10627cf08eb7dd5cf188961dd3",
+            "sha256": "053c35f4efff4900c24b6362fd5d6345142d0b10627cf08eb7dd5cf188961dd3"
+          }
+        }
+      ]
+    },
+    "2027-01-classic-03-practice": {
+      "kind": "reel_video",
+      "sourceKey": "01c5cdb05e687f83f4bfa1473a0e018900262a59477d4092d20e1460ce64e732",
+      "renderedAt": "2026-12-31T23:16:45.318Z",
+      "publicationStatus": "export_only",
+      "assets": [
+        {
+          "sourceUrl": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reels/2027-01-classic-03-practice.mp4",
+          "file": "2027-01-classic-03-practice-full.mp4",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reposts/2027-01-classic-03-practice-full.mp4",
+          "width": 1080,
+          "height": 1920,
+          "mediaType": "VIDEO",
+          "mimeType": "video/mp4",
+          "sha256": "835dd5b885c478daa7901ca82b2acbbdc21355d99a4cc1c2432774f98d45cef5",
+          "geometry": {
+            "sourceWidth": 1080,
+            "sourceHeight": 1920,
+            "outputWidth": 1080,
+            "outputHeight": 1920,
+            "x": 0,
+            "y": 0,
+            "width": 1080,
+            "height": 1920,
+            "scale": 1,
+            "sourceRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "targetRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "sourceSha256": "835dd5b885c478daa7901ca82b2acbbdc21355d99a4cc1c2432774f98d45cef5",
+            "sha256": "835dd5b885c478daa7901ca82b2acbbdc21355d99a4cc1c2432774f98d45cef5"
+          }
+        }
+      ]
+    },
+    "2027-01-classic-04-practice": {
+      "kind": "reel_video",
+      "sourceKey": "981377ff601c6169d262f1248c406b3a70b3615993b6cbe43cdd6c5f53c11f57",
+      "renderedAt": "2026-12-31T23:16:45.322Z",
+      "publicationStatus": "export_only",
+      "assets": [
+        {
+          "sourceUrl": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reels/2027-01-classic-04-practice.mp4",
+          "file": "2027-01-classic-04-practice-full.mp4",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reposts/2027-01-classic-04-practice-full.mp4",
+          "width": 1080,
+          "height": 1920,
+          "mediaType": "VIDEO",
+          "mimeType": "video/mp4",
+          "sha256": "7b294bb9d0876d9ffd3d5df48ff8cc2e2f29ae8dbbc4116eff717f6368fad96e",
+          "geometry": {
+            "sourceWidth": 1080,
+            "sourceHeight": 1920,
+            "outputWidth": 1080,
+            "outputHeight": 1920,
+            "x": 0,
+            "y": 0,
+            "width": 1080,
+            "height": 1920,
+            "scale": 1,
+            "sourceRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "targetRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "sourceSha256": "7b294bb9d0876d9ffd3d5df48ff8cc2e2f29ae8dbbc4116eff717f6368fad96e",
+            "sha256": "7b294bb9d0876d9ffd3d5df48ff8cc2e2f29ae8dbbc4116eff717f6368fad96e"
+          }
+        }
+      ]
+    },
+    "2027-01-classic-05-practice": {
+      "kind": "reel_video",
+      "sourceKey": "c6a2a8b0276575175e45fb0223d84e4f1ca1ea1e1edbd1992502bbebc1258a0d",
+      "renderedAt": "2026-12-31T23:16:45.325Z",
+      "publicationStatus": "export_only",
+      "assets": [
+        {
+          "sourceUrl": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reels/2027-01-classic-05-practice.mp4",
+          "file": "2027-01-classic-05-practice-full.mp4",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reposts/2027-01-classic-05-practice-full.mp4",
+          "width": 1080,
+          "height": 1920,
+          "mediaType": "VIDEO",
+          "mimeType": "video/mp4",
+          "sha256": "3f96faa14f394e62b6621a42db12db53a364da4226ddb01db69ae3ff2455a897",
+          "geometry": {
+            "sourceWidth": 1080,
+            "sourceHeight": 1920,
+            "outputWidth": 1080,
+            "outputHeight": 1920,
+            "x": 0,
+            "y": 0,
+            "width": 1080,
+            "height": 1920,
+            "scale": 1,
+            "sourceRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "targetRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "sourceSha256": "3f96faa14f394e62b6621a42db12db53a364da4226ddb01db69ae3ff2455a897",
+            "sha256": "3f96faa14f394e62b6621a42db12db53a364da4226ddb01db69ae3ff2455a897"
+          }
+        }
+      ]
+    },
+    "2027-01-classic-06-practice": {
+      "kind": "reel_video",
+      "sourceKey": "0f64f3a6b2e61719f5ad2c9d561dfe85584c972dfc995322c450be2c442f4503",
+      "renderedAt": "2026-12-31T23:16:45.327Z",
+      "publicationStatus": "export_only",
+      "assets": [
+        {
+          "sourceUrl": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reels/2027-01-classic-06-practice.mp4",
+          "file": "2027-01-classic-06-practice-full.mp4",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reposts/2027-01-classic-06-practice-full.mp4",
+          "width": 1080,
+          "height": 1920,
+          "mediaType": "VIDEO",
+          "mimeType": "video/mp4",
+          "sha256": "a5dd251febd1cad77730a54692ecc7bd2d54877534e5b3bc0c6bb188ac48103e",
+          "geometry": {
+            "sourceWidth": 1080,
+            "sourceHeight": 1920,
+            "outputWidth": 1080,
+            "outputHeight": 1920,
+            "x": 0,
+            "y": 0,
+            "width": 1080,
+            "height": 1920,
+            "scale": 1,
+            "sourceRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "targetRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "sourceSha256": "a5dd251febd1cad77730a54692ecc7bd2d54877534e5b3bc0c6bb188ac48103e",
+            "sha256": "a5dd251febd1cad77730a54692ecc7bd2d54877534e5b3bc0c6bb188ac48103e"
+          }
+        }
+      ]
+    },
+    "2027-01-classic-07-practice": {
+      "kind": "reel_video",
+      "sourceKey": "efa70b6d3325e4ea491f0472e3043137a2276970038f400e5fec8d49785ab04b",
+      "renderedAt": "2026-12-31T23:16:45.329Z",
+      "publicationStatus": "export_only",
+      "assets": [
+        {
+          "sourceUrl": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reels/2027-01-classic-07-practice.mp4",
+          "file": "2027-01-classic-07-practice-full.mp4",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reposts/2027-01-classic-07-practice-full.mp4",
+          "width": 1080,
+          "height": 1920,
+          "mediaType": "VIDEO",
+          "mimeType": "video/mp4",
+          "sha256": "08ef37c86ade9ecbaf32d137c5771db06811d4fe0053b6d546e2409114cc4007",
+          "geometry": {
+            "sourceWidth": 1080,
+            "sourceHeight": 1920,
+            "outputWidth": 1080,
+            "outputHeight": 1920,
+            "x": 0,
+            "y": 0,
+            "width": 1080,
+            "height": 1920,
+            "scale": 1,
+            "sourceRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "targetRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "sourceSha256": "08ef37c86ade9ecbaf32d137c5771db06811d4fe0053b6d546e2409114cc4007",
+            "sha256": "08ef37c86ade9ecbaf32d137c5771db06811d4fe0053b6d546e2409114cc4007"
+          }
+        }
+      ]
+    },
+    "2027-01-classic-08-practice": {
+      "kind": "reel_video",
+      "sourceKey": "e85e2030f2bbe07d76fae56443f191f694d0cf53e41119b213a4e7b061bdfd1d",
+      "renderedAt": "2026-12-31T23:16:45.332Z",
+      "publicationStatus": "export_only",
+      "assets": [
+        {
+          "sourceUrl": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reels/2027-01-classic-08-practice.mp4",
+          "file": "2027-01-classic-08-practice-full.mp4",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reposts/2027-01-classic-08-practice-full.mp4",
+          "width": 1080,
+          "height": 1920,
+          "mediaType": "VIDEO",
+          "mimeType": "video/mp4",
+          "sha256": "945fb9b49f939e158ebd4a1d5d5d2ee8f3c3b53add1c68533c1c0530ea863dc6",
+          "geometry": {
+            "sourceWidth": 1080,
+            "sourceHeight": 1920,
+            "outputWidth": 1080,
+            "outputHeight": 1920,
+            "x": 0,
+            "y": 0,
+            "width": 1080,
+            "height": 1920,
+            "scale": 1,
+            "sourceRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "targetRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "sourceSha256": "945fb9b49f939e158ebd4a1d5d5d2ee8f3c3b53add1c68533c1c0530ea863dc6",
+            "sha256": "945fb9b49f939e158ebd4a1d5d5d2ee8f3c3b53add1c68533c1c0530ea863dc6"
+          }
+        }
+      ]
+    },
+    "2027-01-classic-09-practice": {
+      "kind": "reel_video",
+      "sourceKey": "8134d5be634661f81cfd8268621d77b8e90537acda4d5b21662be481931dd1b2",
+      "renderedAt": "2026-12-31T23:16:45.335Z",
+      "publicationStatus": "export_only",
+      "assets": [
+        {
+          "sourceUrl": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reels/2027-01-classic-09-practice.mp4",
+          "file": "2027-01-classic-09-practice-full.mp4",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reposts/2027-01-classic-09-practice-full.mp4",
+          "width": 1080,
+          "height": 1920,
+          "mediaType": "VIDEO",
+          "mimeType": "video/mp4",
+          "sha256": "ebce43c5b118ea0d17e021d0e3c307739011d57aa794a82c6426491d49cf8253",
+          "geometry": {
+            "sourceWidth": 1080,
+            "sourceHeight": 1920,
+            "outputWidth": 1080,
+            "outputHeight": 1920,
+            "x": 0,
+            "y": 0,
+            "width": 1080,
+            "height": 1920,
+            "scale": 1,
+            "sourceRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "targetRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "sourceSha256": "ebce43c5b118ea0d17e021d0e3c307739011d57aa794a82c6426491d49cf8253",
+            "sha256": "ebce43c5b118ea0d17e021d0e3c307739011d57aa794a82c6426491d49cf8253"
+          }
+        }
+      ]
+    },
+    "2027-01-classic-10-practice": {
+      "kind": "reel_video",
+      "sourceKey": "45a40cc8846dbc5f299f583c8f951100ecc28682292f041240499546970bfaef",
+      "renderedAt": "2026-12-31T23:16:45.337Z",
+      "publicationStatus": "export_only",
+      "assets": [
+        {
+          "sourceUrl": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reels/2027-01-classic-10-practice.mp4",
+          "file": "2027-01-classic-10-practice-full.mp4",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reposts/2027-01-classic-10-practice-full.mp4",
+          "width": 1080,
+          "height": 1920,
+          "mediaType": "VIDEO",
+          "mimeType": "video/mp4",
+          "sha256": "1a540f8693a1d5ad561cbf506f3aac1c75fe8fc15d7d2e1b7eb7bbcd2b8653cf",
+          "geometry": {
+            "sourceWidth": 1080,
+            "sourceHeight": 1920,
+            "outputWidth": 1080,
+            "outputHeight": 1920,
+            "x": 0,
+            "y": 0,
+            "width": 1080,
+            "height": 1920,
+            "scale": 1,
+            "sourceRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "targetRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "sourceSha256": "1a540f8693a1d5ad561cbf506f3aac1c75fe8fc15d7d2e1b7eb7bbcd2b8653cf",
+            "sha256": "1a540f8693a1d5ad561cbf506f3aac1c75fe8fc15d7d2e1b7eb7bbcd2b8653cf"
+          }
+        }
+      ]
+    },
+    "2027-01-classic-11-practice": {
+      "kind": "reel_video",
+      "sourceKey": "0c27c9e879bc23db57eda2a5a65fc34a991641610f37828710e8a5ca4861534d",
+      "renderedAt": "2026-12-31T23:16:45.340Z",
+      "publicationStatus": "export_only",
+      "assets": [
+        {
+          "sourceUrl": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reels/2027-01-classic-11-practice.mp4",
+          "file": "2027-01-classic-11-practice-full.mp4",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reposts/2027-01-classic-11-practice-full.mp4",
+          "width": 1080,
+          "height": 1920,
+          "mediaType": "VIDEO",
+          "mimeType": "video/mp4",
+          "sha256": "3bf0f0ef8fb72f6904f5c044c8c8b008bf26407a0219dc5fea24647a7b236b21",
+          "geometry": {
+            "sourceWidth": 1080,
+            "sourceHeight": 1920,
+            "outputWidth": 1080,
+            "outputHeight": 1920,
+            "x": 0,
+            "y": 0,
+            "width": 1080,
+            "height": 1920,
+            "scale": 1,
+            "sourceRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "targetRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "sourceSha256": "3bf0f0ef8fb72f6904f5c044c8c8b008bf26407a0219dc5fea24647a7b236b21",
+            "sha256": "3bf0f0ef8fb72f6904f5c044c8c8b008bf26407a0219dc5fea24647a7b236b21"
+          }
+        }
+      ]
+    },
+    "2027-01-classic-12-practice": {
+      "kind": "reel_video",
+      "sourceKey": "0473ad2e9540aeba41d3ded6c9c47c57597971a734e4ab24eaf3da9c11bf0bd6",
+      "renderedAt": "2026-12-31T23:16:45.343Z",
+      "publicationStatus": "export_only",
+      "assets": [
+        {
+          "sourceUrl": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reels/2027-01-classic-12-practice.mp4",
+          "file": "2027-01-classic-12-practice-full.mp4",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reposts/2027-01-classic-12-practice-full.mp4",
+          "width": 1080,
+          "height": 1920,
+          "mediaType": "VIDEO",
+          "mimeType": "video/mp4",
+          "sha256": "565e110bd7c9721d8574a5d0765722bf4382ee7a7cc1fb7cdf6c686393a5e273",
+          "geometry": {
+            "sourceWidth": 1080,
+            "sourceHeight": 1920,
+            "outputWidth": 1080,
+            "outputHeight": 1920,
+            "x": 0,
+            "y": 0,
+            "width": 1080,
+            "height": 1920,
+            "scale": 1,
+            "sourceRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "targetRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "sourceSha256": "565e110bd7c9721d8574a5d0765722bf4382ee7a7cc1fb7cdf6c686393a5e273",
+            "sha256": "565e110bd7c9721d8574a5d0765722bf4382ee7a7cc1fb7cdf6c686393a5e273"
+          }
+        }
+      ]
+    },
+    "2027-01-classic-13-practice": {
+      "kind": "reel_video",
+      "sourceKey": "3a2bcd54bc3834e155e50881ac941f6d60fe44d77334f02b628c1be84f507b95",
+      "renderedAt": "2026-12-31T23:16:45.346Z",
+      "publicationStatus": "export_only",
+      "assets": [
+        {
+          "sourceUrl": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reels/2027-01-classic-13-practice.mp4",
+          "file": "2027-01-classic-13-practice-full.mp4",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reposts/2027-01-classic-13-practice-full.mp4",
+          "width": 1080,
+          "height": 1920,
+          "mediaType": "VIDEO",
+          "mimeType": "video/mp4",
+          "sha256": "2b9ba49537c4b6eec923c324db97d07f9925da17735ec5f03b15369413af7e98",
+          "geometry": {
+            "sourceWidth": 1080,
+            "sourceHeight": 1920,
+            "outputWidth": 1080,
+            "outputHeight": 1920,
+            "x": 0,
+            "y": 0,
+            "width": 1080,
+            "height": 1920,
+            "scale": 1,
+            "sourceRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "targetRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "sourceSha256": "2b9ba49537c4b6eec923c324db97d07f9925da17735ec5f03b15369413af7e98",
+            "sha256": "2b9ba49537c4b6eec923c324db97d07f9925da17735ec5f03b15369413af7e98"
+          }
+        }
+      ]
+    },
+    "2027-01-classic-14-practice": {
+      "kind": "reel_video",
+      "sourceKey": "b8705a6a50b63559cee47356715d68f50dfaa3a360b26b7dadbb178484e8a38b",
+      "renderedAt": "2026-12-31T23:16:45.348Z",
+      "publicationStatus": "export_only",
+      "assets": [
+        {
+          "sourceUrl": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reels/2027-01-classic-14-practice.mp4",
+          "file": "2027-01-classic-14-practice-full.mp4",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reposts/2027-01-classic-14-practice-full.mp4",
+          "width": 1080,
+          "height": 1920,
+          "mediaType": "VIDEO",
+          "mimeType": "video/mp4",
+          "sha256": "6221cbad94250a3870e63bbe7e16bc33d40319f9718070fa19ac42b7ca11d3e6",
+          "geometry": {
+            "sourceWidth": 1080,
+            "sourceHeight": 1920,
+            "outputWidth": 1080,
+            "outputHeight": 1920,
+            "x": 0,
+            "y": 0,
+            "width": 1080,
+            "height": 1920,
+            "scale": 1,
+            "sourceRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "targetRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "sourceSha256": "6221cbad94250a3870e63bbe7e16bc33d40319f9718070fa19ac42b7ca11d3e6",
+            "sha256": "6221cbad94250a3870e63bbe7e16bc33d40319f9718070fa19ac42b7ca11d3e6"
+          }
+        }
+      ]
+    },
+    "2027-01-classic-15-practice": {
+      "kind": "reel_video",
+      "sourceKey": "9a245c3480da0f66981b1d4d868d7d1b78c2e98d202f046cc8e57343dc80e60a",
+      "renderedAt": "2026-12-31T23:16:45.350Z",
+      "publicationStatus": "export_only",
+      "assets": [
+        {
+          "sourceUrl": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reels/2027-01-classic-15-practice.mp4",
+          "file": "2027-01-classic-15-practice-full.mp4",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reposts/2027-01-classic-15-practice-full.mp4",
+          "width": 1080,
+          "height": 1920,
+          "mediaType": "VIDEO",
+          "mimeType": "video/mp4",
+          "sha256": "48514eef0273c16636fd3d88cd6a84c883517b9d1406a858991b0a69c9d7a9cc",
+          "geometry": {
+            "sourceWidth": 1080,
+            "sourceHeight": 1920,
+            "outputWidth": 1080,
+            "outputHeight": 1920,
+            "x": 0,
+            "y": 0,
+            "width": 1080,
+            "height": 1920,
+            "scale": 1,
+            "sourceRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "targetRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "sourceSha256": "48514eef0273c16636fd3d88cd6a84c883517b9d1406a858991b0a69c9d7a9cc",
+            "sha256": "48514eef0273c16636fd3d88cd6a84c883517b9d1406a858991b0a69c9d7a9cc"
+          }
+        }
+      ]
+    },
+    "2027-01-classic-16-practice": {
+      "kind": "reel_video",
+      "sourceKey": "3442c73148a5d272700a7f4e1b6a0c3071faf3c636f918d75cf3da90640fbc74",
+      "renderedAt": "2026-12-31T23:16:45.354Z",
+      "publicationStatus": "export_only",
+      "assets": [
+        {
+          "sourceUrl": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reels/2027-01-classic-16-practice.mp4",
+          "file": "2027-01-classic-16-practice-full.mp4",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reposts/2027-01-classic-16-practice-full.mp4",
+          "width": 1080,
+          "height": 1920,
+          "mediaType": "VIDEO",
+          "mimeType": "video/mp4",
+          "sha256": "4ed088c26e50c9370b9238872ace8e1ab6d842e7521d1ad797bbadbf65aa60f9",
+          "geometry": {
+            "sourceWidth": 1080,
+            "sourceHeight": 1920,
+            "outputWidth": 1080,
+            "outputHeight": 1920,
+            "x": 0,
+            "y": 0,
+            "width": 1080,
+            "height": 1920,
+            "scale": 1,
+            "sourceRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "targetRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "sourceSha256": "4ed088c26e50c9370b9238872ace8e1ab6d842e7521d1ad797bbadbf65aa60f9",
+            "sha256": "4ed088c26e50c9370b9238872ace8e1ab6d842e7521d1ad797bbadbf65aa60f9"
+          }
+        }
+      ]
+    },
+    "2027-01-classic-17-practice": {
+      "kind": "reel_video",
+      "sourceKey": "c520197ea588f56a3eadf3969f6c610c4e9e84a6ded0fb72036b56a9aa57a873",
+      "renderedAt": "2026-12-31T23:16:45.356Z",
+      "publicationStatus": "export_only",
+      "assets": [
+        {
+          "sourceUrl": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reels/2027-01-classic-17-practice.mp4",
+          "file": "2027-01-classic-17-practice-full.mp4",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reposts/2027-01-classic-17-practice-full.mp4",
+          "width": 1080,
+          "height": 1920,
+          "mediaType": "VIDEO",
+          "mimeType": "video/mp4",
+          "sha256": "114e038193df9fcb7f85e94dcc4ebca473cd7a10050beb9ce8af424d8a3f5b00",
+          "geometry": {
+            "sourceWidth": 1080,
+            "sourceHeight": 1920,
+            "outputWidth": 1080,
+            "outputHeight": 1920,
+            "x": 0,
+            "y": 0,
+            "width": 1080,
+            "height": 1920,
+            "scale": 1,
+            "sourceRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "targetRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "sourceSha256": "114e038193df9fcb7f85e94dcc4ebca473cd7a10050beb9ce8af424d8a3f5b00",
+            "sha256": "114e038193df9fcb7f85e94dcc4ebca473cd7a10050beb9ce8af424d8a3f5b00"
+          }
+        }
+      ]
+    },
+    "2027-01-classic-18-practice": {
+      "kind": "reel_video",
+      "sourceKey": "8a4d24ff39e8c441903cd1d494384bda6ee5723e4f3087ab380855b081955bfa",
+      "renderedAt": "2026-12-31T23:16:45.359Z",
+      "publicationStatus": "export_only",
+      "assets": [
+        {
+          "sourceUrl": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reels/2027-01-classic-18-practice.mp4",
+          "file": "2027-01-classic-18-practice-full.mp4",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reposts/2027-01-classic-18-practice-full.mp4",
+          "width": 1080,
+          "height": 1920,
+          "mediaType": "VIDEO",
+          "mimeType": "video/mp4",
+          "sha256": "de933f5f37ef8d9d5b27643ec8553933ccb0ddd53ab33beba2a6357294231950",
+          "geometry": {
+            "sourceWidth": 1080,
+            "sourceHeight": 1920,
+            "outputWidth": 1080,
+            "outputHeight": 1920,
+            "x": 0,
+            "y": 0,
+            "width": 1080,
+            "height": 1920,
+            "scale": 1,
+            "sourceRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "targetRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "sourceSha256": "de933f5f37ef8d9d5b27643ec8553933ccb0ddd53ab33beba2a6357294231950",
+            "sha256": "de933f5f37ef8d9d5b27643ec8553933ccb0ddd53ab33beba2a6357294231950"
+          }
+        }
+      ]
+    },
+    "2027-01-classic-19-practice": {
+      "kind": "reel_video",
+      "sourceKey": "2dad3bb37cff720384257f82fe6489908c9baded5b2dee5c6ba844449c5c6851",
+      "renderedAt": "2026-12-31T23:16:45.361Z",
+      "publicationStatus": "export_only",
+      "assets": [
+        {
+          "sourceUrl": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reels/2027-01-classic-19-practice.mp4",
+          "file": "2027-01-classic-19-practice-full.mp4",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reposts/2027-01-classic-19-practice-full.mp4",
+          "width": 1080,
+          "height": 1920,
+          "mediaType": "VIDEO",
+          "mimeType": "video/mp4",
+          "sha256": "c507c5d7188548d4fd70efa760bce7ddaa52175c7c718c606bdfccbfc1c88f27",
+          "geometry": {
+            "sourceWidth": 1080,
+            "sourceHeight": 1920,
+            "outputWidth": 1080,
+            "outputHeight": 1920,
+            "x": 0,
+            "y": 0,
+            "width": 1080,
+            "height": 1920,
+            "scale": 1,
+            "sourceRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "targetRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "sourceSha256": "c507c5d7188548d4fd70efa760bce7ddaa52175c7c718c606bdfccbfc1c88f27",
+            "sha256": "c507c5d7188548d4fd70efa760bce7ddaa52175c7c718c606bdfccbfc1c88f27"
+          }
+        }
+      ]
+    },
+    "2027-01-classic-20-practice": {
+      "kind": "reel_video",
+      "sourceKey": "36289344da85007b4c1613efed8fa4fde9e0ef227736d4270da94c4a9852d88a",
+      "renderedAt": "2026-12-31T23:16:45.364Z",
+      "publicationStatus": "export_only",
+      "assets": [
+        {
+          "sourceUrl": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reels/2027-01-classic-20-practice.mp4",
+          "file": "2027-01-classic-20-practice-full.mp4",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reposts/2027-01-classic-20-practice-full.mp4",
+          "width": 1080,
+          "height": 1920,
+          "mediaType": "VIDEO",
+          "mimeType": "video/mp4",
+          "sha256": "8e9d5c3d406beb45960c0eb5265bc544aa0c0f25ccd9ac21ea3e964e57bc15f1",
+          "geometry": {
+            "sourceWidth": 1080,
+            "sourceHeight": 1920,
+            "outputWidth": 1080,
+            "outputHeight": 1920,
+            "x": 0,
+            "y": 0,
+            "width": 1080,
+            "height": 1920,
+            "scale": 1,
+            "sourceRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "targetRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "sourceSha256": "8e9d5c3d406beb45960c0eb5265bc544aa0c0f25ccd9ac21ea3e964e57bc15f1",
+            "sha256": "8e9d5c3d406beb45960c0eb5265bc544aa0c0f25ccd9ac21ea3e964e57bc15f1"
+          }
+        }
+      ]
+    },
+    "2027-01-classic-21-practice": {
+      "kind": "reel_video",
+      "sourceKey": "36952b46bda952da9dec3aecea4427232a034ec6332a22cce04b8bc1505108c5",
+      "renderedAt": "2026-12-31T23:16:45.366Z",
+      "publicationStatus": "export_only",
+      "assets": [
+        {
+          "sourceUrl": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reels/2027-01-classic-21-practice.mp4",
+          "file": "2027-01-classic-21-practice-full.mp4",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reposts/2027-01-classic-21-practice-full.mp4",
+          "width": 1080,
+          "height": 1920,
+          "mediaType": "VIDEO",
+          "mimeType": "video/mp4",
+          "sha256": "165261e73b5867c0897ff30d9b307fc1e87df1fa31141b0e0bfe610f6450d587",
+          "geometry": {
+            "sourceWidth": 1080,
+            "sourceHeight": 1920,
+            "outputWidth": 1080,
+            "outputHeight": 1920,
+            "x": 0,
+            "y": 0,
+            "width": 1080,
+            "height": 1920,
+            "scale": 1,
+            "sourceRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "targetRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "sourceSha256": "165261e73b5867c0897ff30d9b307fc1e87df1fa31141b0e0bfe610f6450d587",
+            "sha256": "165261e73b5867c0897ff30d9b307fc1e87df1fa31141b0e0bfe610f6450d587"
+          }
+        }
+      ]
+    },
+    "2027-01-classic-22-practice": {
+      "kind": "reel_video",
+      "sourceKey": "940868259a841f5ee4839d71e8902de2192fc87b0ff5ef315f5a32a7545b1a34",
+      "renderedAt": "2026-12-31T23:16:45.368Z",
+      "publicationStatus": "export_only",
+      "assets": [
+        {
+          "sourceUrl": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reels/2027-01-classic-22-practice.mp4",
+          "file": "2027-01-classic-22-practice-full.mp4",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reposts/2027-01-classic-22-practice-full.mp4",
+          "width": 1080,
+          "height": 1920,
+          "mediaType": "VIDEO",
+          "mimeType": "video/mp4",
+          "sha256": "b86ba3b4db98e9be0b964512d48da651596c5aa422edadc7803380452dcbe89e",
+          "geometry": {
+            "sourceWidth": 1080,
+            "sourceHeight": 1920,
+            "outputWidth": 1080,
+            "outputHeight": 1920,
+            "x": 0,
+            "y": 0,
+            "width": 1080,
+            "height": 1920,
+            "scale": 1,
+            "sourceRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "targetRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "sourceSha256": "b86ba3b4db98e9be0b964512d48da651596c5aa422edadc7803380452dcbe89e",
+            "sha256": "b86ba3b4db98e9be0b964512d48da651596c5aa422edadc7803380452dcbe89e"
+          }
+        }
+      ]
+    },
+    "2027-01-classic-23-practice": {
+      "kind": "reel_video",
+      "sourceKey": "2ff69ef8955b5cd2775e618ef1006763bdca2ea1b7b327129a5c493381bf967e",
+      "renderedAt": "2026-12-31T23:16:45.371Z",
+      "publicationStatus": "export_only",
+      "assets": [
+        {
+          "sourceUrl": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reels/2027-01-classic-23-practice.mp4",
+          "file": "2027-01-classic-23-practice-full.mp4",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reposts/2027-01-classic-23-practice-full.mp4",
+          "width": 1080,
+          "height": 1920,
+          "mediaType": "VIDEO",
+          "mimeType": "video/mp4",
+          "sha256": "29046fae582621f7c4a9f3857affd7f67be67b88b98e2a553fe029377643cd93",
+          "geometry": {
+            "sourceWidth": 1080,
+            "sourceHeight": 1920,
+            "outputWidth": 1080,
+            "outputHeight": 1920,
+            "x": 0,
+            "y": 0,
+            "width": 1080,
+            "height": 1920,
+            "scale": 1,
+            "sourceRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "targetRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "sourceSha256": "29046fae582621f7c4a9f3857affd7f67be67b88b98e2a553fe029377643cd93",
+            "sha256": "29046fae582621f7c4a9f3857affd7f67be67b88b98e2a553fe029377643cd93"
+          }
+        }
+      ]
+    },
+    "2027-01-classic-24-practice": {
+      "kind": "reel_video",
+      "sourceKey": "b837c0511eecc7ffafab76b63d97e36c4efacd632d4082250e1ab2980404389a",
+      "renderedAt": "2026-12-31T23:16:45.373Z",
+      "publicationStatus": "export_only",
+      "assets": [
+        {
+          "sourceUrl": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reels/2027-01-classic-24-practice.mp4",
+          "file": "2027-01-classic-24-practice-full.mp4",
+          "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reposts/2027-01-classic-24-practice-full.mp4",
+          "width": 1080,
+          "height": 1920,
+          "mediaType": "VIDEO",
+          "mimeType": "video/mp4",
+          "sha256": "52ddafc82af9949b9d9cfa21b9eab42e90075096b11d9ea798f909aa744b0fb3",
+          "geometry": {
+            "sourceWidth": 1080,
+            "sourceHeight": 1920,
+            "outputWidth": 1080,
+            "outputHeight": 1920,
+            "x": 0,
+            "y": 0,
+            "width": 1080,
+            "height": 1920,
+            "scale": 1,
+            "sourceRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "targetRect": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "sourceSha256": "52ddafc82af9949b9d9cfa21b9eab42e90075096b11d9ea798f909aa744b0fb3",
+            "sha256": "52ddafc82af9949b9d9cfa21b9eab42e90075096b11d9ea798f909aa744b0fb3"
+          }
+        }
+      ]
     }
   }
 }

@@ -14286,6 +14286,1398 @@
         "#числасловами"
       ],
       "sourceNote": "Ответ на задание — строка 1. Пара «с восемьюстами / с восьмьюстами» заменена корректором на «с четыремястами / с четырьмястами». Заголовок переделан фабрикой: исходный вопрос («где исправление — одна буква») после замены строки 2 перестал иметь единственный ответ."
+    },
+    {
+      "id": "2027-01-classic-01-practice",
+      "date": "2027-01-01",
+      "scheduledAt": "2027-01-01T07:00:00.000Z",
+      "rubric": "ЕГЭ",
+      "kicker": "СУЩЕСТВИТЕЛЬНОЕ",
+      "title": "Как согласовать\nчислительное?",
+      "heads": [
+        "Так пишут",
+        "А надо"
+      ],
+      "rows": [
+        [
+          "пять килограмма",
+          "пять килограммов"
+        ],
+        [
+          "пара ботинков",
+          "пара ботинок"
+        ],
+        [
+          "несколько яблока",
+          "несколько яблок"
+        ],
+        [
+          "килограмм апельсин",
+          "килограмм апельсинов"
+        ]
+      ],
+      "hashtags": [
+        "#русскийязык",
+        "#грамотность"
+      ],
+      "format": "Reels",
+      "status": "approved",
+      "school": false,
+      "visualStyle": "classic-table",
+      "hideFooter": true,
+      "showProgress": false,
+      "storyRepostMode": "full_video",
+      "branding": {
+        "show_handle": false,
+        "show_author_signature": false,
+        "show_services_footer": false
+      },
+      "caption": "После слов «пять», «несколько» существительное обычно стоит во множественном числе родительного падежа: килограммов, яблок. Проверяйте формы по словарю и учитывайте контекст счёта.",
+      "sourceNote": "Русский орфографический словарь РАН; грамматические формы существительных «ботинок», «яблоко», «апельсин».",
+      "sources": [
+        "https://gramota.ru/poisk?query=существительное"
+      ],
+      "campaignId": "anna-retouch-music-v3-20261031",
+      "assetSelection": {
+        "photoId": "library-warm",
+        "musicId": "chopin-op37-no2",
+        "musicOffsetSeconds": 0,
+        "backgroundPosition": "50% 50%"
+      }
+    },
+    {
+      "id": "2027-01-classic-02-practice",
+      "date": "2027-01-01",
+      "scheduledAt": "2027-01-01T11:00:00.000Z",
+      "rubric": "ОГЭ",
+      "kicker": "ПРИСТАВКА ИЛИ ПРЕДЛОГ",
+      "title": "В каком варианте\nнужен пробел?",
+      "heads": [
+        "Так пишут",
+        "А надо"
+      ],
+      "rows": [
+        [
+          "(в)следствие дождя",
+          "вследствие дождя"
+        ],
+        [
+          "иметь (в)виду",
+          "иметь в виду"
+        ],
+        [
+          "(на)встречу ветру",
+          "навстречу ветру"
+        ],
+        [
+          "(в)течение дня",
+          "в течение дня"
+        ]
+      ],
+      "hashtags": [
+        "#русскийязык",
+        "#грамотность"
+      ],
+      "format": "Reels",
+      "status": "approved",
+      "school": false,
+      "visualStyle": "classic-table",
+      "hideFooter": true,
+      "showProgress": false,
+      "storyRepostMode": "full_video",
+      "branding": {
+        "show_handle": false,
+        "show_author_signature": false,
+        "show_services_footer": false
+      },
+      "caption": "«Вследствие» со значением причины и «навстречу» пишутся слитно. В устойчивом сочетании «иметь в виду» и в значении времени «в течение дня» нужен пробел.",
+      "sourceNote": "Правила русской орфографии и пунктуации; Грамота.ру, словарные статьи «вследствие», «навстречу», «в виду», «в течение».",
+      "sources": [
+        "https://gramota.ru/poisk?query=приставка%20или%20предлог"
+      ],
+      "campaignId": "anna-retouch-music-v3-20261031",
+      "assetSelection": {
+        "photoId": "books-pile",
+        "musicId": "bach-var1-ishizaka",
+        "musicOffsetSeconds": 0.7,
+        "backgroundPosition": "72% 50%"
+      }
+    },
+    {
+      "id": "2027-01-classic-03-practice",
+      "date": "2027-01-01",
+      "scheduledAt": "2027-01-01T16:00:00.000Z",
+      "rubric": "Грамотность",
+      "kicker": "ОДЕТЬ ИЛИ НАДЕТЬ",
+      "title": "Что можно надеть,\nа кого одеть?",
+      "heads": [
+        "Так пишут",
+        "А надо"
+      ],
+      "rows": [
+        [
+          "одеть пиджак",
+          "надеть пиджак"
+        ],
+        [
+          "надеть ребёнка",
+          "одеть ребёнка"
+        ],
+        [
+          "одеть шапку",
+          "надеть шапку"
+        ],
+        [
+          "надеть сестру",
+          "одеть сестру"
+        ]
+      ],
+      "hashtags": [
+        "#русскийязык",
+        "#грамотность"
+      ],
+      "format": "Reels",
+      "status": "approved",
+      "school": false,
+      "visualStyle": "classic-table",
+      "hideFooter": true,
+      "showProgress": false,
+      "storyRepostMode": "full_video",
+      "branding": {
+        "show_handle": false,
+        "show_author_signature": false,
+        "show_services_footer": false
+      },
+      "caption": "Пиджак, шапку надевают; ребёнка и сестру одевают. В каждом примере проверяем вопрос: надеть что? одеть кого?",
+      "sourceNote": "Грамота.ру, словарная статья «надеть»; толковые словари русского языка.",
+      "sources": [
+        "https://gramota.ru/poisk?query=одеть%20или%20надеть"
+      ],
+      "campaignId": "anna-retouch-music-v3-20261031",
+      "assetSelection": {
+        "photoId": "journal-writing",
+        "musicId": "chopin-op62-no1",
+        "musicOffsetSeconds": 1.4,
+        "backgroundPosition": "85% 50%"
+      }
+    },
+    {
+      "id": "2027-01-classic-04-practice",
+      "date": "2027-01-02",
+      "scheduledAt": "2027-01-02T07:00:00.000Z",
+      "rubric": "Олимпиадная разминка",
+      "kicker": "ПРОВЕРЬТЕ СВЯЗЬ",
+      "title": "Где предлог\nпоменял смысл?",
+      "heads": [
+        "Так пишут",
+        "А надо"
+      ],
+      "rows": [
+        [
+          "войти на комнату",
+          "войти в комнату"
+        ],
+        [
+          "выйти с комнаты",
+          "выйти из комнаты"
+        ],
+        [
+          "вернуться из прогулки",
+          "вернуться с прогулки"
+        ],
+        [
+          "вернуться с путешествия",
+          "вернуться из путешествия"
+        ]
+      ],
+      "hashtags": [
+        "#русскийязык",
+        "#грамотность"
+      ],
+      "format": "Reels",
+      "status": "approved",
+      "school": false,
+      "visualStyle": "classic-table",
+      "hideFooter": true,
+      "showProgress": false,
+      "storyRepostMode": "full_video",
+      "branding": {
+        "show_handle": false,
+        "show_author_signature": false,
+        "show_services_footer": false
+      },
+      "caption": "Предлоги задают отношения между словами. Из помещения выходят «из комнаты», а с прогулки возвращаются «с прогулки». Последняя пара намеренно нарушает привычную сочетаемость.",
+      "sourceNote": "Толковые и фразеологические словари русского языка; авторская разминка на сочетаемость.",
+      "sources": [
+        "https://gramota.ru/poisk?query=проверьте%20связь"
+      ],
+      "campaignId": "anna-retouch-music-v3-20261031",
+      "assetSelection": {
+        "photoId": "uppsala-bookshelves",
+        "musicId": "satie-gymnopedie3",
+        "musicOffsetSeconds": 2.1,
+        "backgroundPosition": "50% 50%"
+      }
+    },
+    {
+      "id": "2027-01-classic-05-practice",
+      "date": "2027-01-02",
+      "scheduledAt": "2027-01-02T11:00:00.000Z",
+      "rubric": "ЕГЭ",
+      "kicker": "НЕ СЛОВО, А УСЛОВИЕ",
+      "title": "Когда «не» пишется\nраздельно?",
+      "heads": [
+        "Так пишут",
+        "А надо"
+      ],
+      "rows": [
+        [
+          "непрочитанная мною книга",
+          "не прочитанная мною книга"
+        ],
+        [
+          "непрочитанный учеником текст",
+          "не прочитанный учеником текст"
+        ],
+        [
+          "книга непрочитана",
+          "книга не прочитана"
+        ],
+        [
+          "задание невыполнено",
+          "задание не выполнено"
+        ]
+      ],
+      "hashtags": [
+        "#русскийязык",
+        "#грамотность"
+      ],
+      "format": "Reels",
+      "status": "approved",
+      "school": false,
+      "visualStyle": "classic-table",
+      "hideFooter": true,
+      "showProgress": false,
+      "storyRepostMode": "full_video",
+      "branding": {
+        "show_handle": false,
+        "show_author_signature": false,
+        "show_services_footer": false
+      },
+      "caption": "У полного причастия с зависимым словом «не» пишется раздельно: не прочитанная мною книга. С кратким причастием тоже раздельно: задание не выполнено. Без зависимых слов возможна слитная форма: непрочитанная книга.",
+      "sourceNote": "Правила русской орфографии и пунктуации, раздел «Не с причастиями»; академический справочник.",
+      "sources": [
+        "https://gramota.ru/poisk?query=не%20слово,%20а%20условие"
+      ],
+      "campaignId": "anna-retouch-music-v3-20261031",
+      "assetSelection": {
+        "photoId": "open-book-plant",
+        "musicId": "schumann-traumerei",
+        "musicOffsetSeconds": 2.8,
+        "backgroundPosition": "72% 50%"
+      }
+    },
+    {
+      "id": "2027-01-classic-06-practice",
+      "date": "2027-01-02",
+      "scheduledAt": "2027-01-02T16:00:00.000Z",
+      "rubric": "ОГЭ",
+      "kicker": "ГЛАСНАЯ В ОКОНЧАНИИ",
+      "title": "Сверьте падеж\nи предлог",
+      "heads": [
+        "Так пишут",
+        "А надо"
+      ],
+      "rows": [
+        [
+          "говорить о поездке",
+          "о поездке"
+        ],
+        [
+          "думать о времени",
+          "о времени"
+        ],
+        [
+          "встретиться в октябре",
+          "в октябре"
+        ],
+        [
+          "помнить о встречи",
+          "о встрече"
+        ]
+      ],
+      "hashtags": [
+        "#русскийязык",
+        "#грамотность"
+      ],
+      "format": "Reels",
+      "status": "approved",
+      "school": false,
+      "visualStyle": "classic-table",
+      "hideFooter": true,
+      "showProgress": false,
+      "storyRepostMode": "full_video",
+      "branding": {
+        "show_handle": false,
+        "show_author_signature": false,
+        "show_services_footer": false
+      },
+      "caption": "Предлог помогает задать падежный вопрос: говорить о чём? о поездке; помнить о чём? о встрече. В последней строке нужна форма предложного падежа.",
+      "sourceNote": "Грамота.ру, грамматический словарь; правила склонения существительных.",
+      "sources": [
+        "https://gramota.ru/poisk?query=гласная%20в%20окончании"
+      ],
+      "campaignId": "anna-retouch-music-v3-20261031",
+      "assetSelection": {
+        "photoId": "desk-books-laptop",
+        "musicId": "mozart40-andante",
+        "musicOffsetSeconds": 3.5,
+        "backgroundPosition": "85% 50%"
+      }
+    },
+    {
+      "id": "2027-01-classic-07-practice",
+      "date": "2027-01-03",
+      "scheduledAt": "2027-01-03T07:00:00.000Z",
+      "rubric": "Грамотность",
+      "kicker": "ВЫБИРАЕМ ГЛАГОЛ",
+      "title": "Что оплачивают,\nа за что платят?",
+      "heads": [
+        "Так пишут",
+        "А надо"
+      ],
+      "rows": [
+        [
+          "оплатить за билет",
+          "оплатить билет"
+        ],
+        [
+          "заплатить билет",
+          "заплатить за билет"
+        ],
+        [
+          "оплатить за регистрацию",
+          "оплатить регистрацию"
+        ],
+        [
+          "заплатить подписку",
+          "заплатить за подписку"
+        ]
+      ],
+      "hashtags": [
+        "#русскийязык",
+        "#грамотность"
+      ],
+      "format": "Reels",
+      "status": "approved",
+      "school": true,
+      "visualStyle": "classic-table",
+      "hideFooter": true,
+      "showProgress": false,
+      "storyRepostMode": "full_video",
+      "branding": {
+        "show_handle": false,
+        "show_author_signature": false,
+        "show_services_footer": false
+      },
+      "caption": "С «оплатить» предлог «за» не нужен: оплатить билет, регистрацию. «Заплатить» употребляется с «за»: заплатить за билет, за подписку. Проверяем не только форму слова, но и управление.",
+      "sourceNote": "Словарь управления русского языка; словарные статьи «оплатить» и «заплатить».",
+      "sources": [
+        "https://gramota.ru/poisk?query=выбираем%20глагол"
+      ],
+      "campaignId": "anna-retouch-music-v3-20261031",
+      "assetSelection": {
+        "photoId": "blank-books-table",
+        "musicId": "schubert-d784-andante",
+        "musicOffsetSeconds": 4.2,
+        "backgroundPosition": "50% 50%"
+      }
+    },
+    {
+      "id": "2027-01-classic-08-practice",
+      "date": "2027-01-03",
+      "scheduledAt": "2027-01-03T11:00:00.000Z",
+      "rubric": "Олимпиадная разминка",
+      "kicker": "СМЫСЛОВАЯ ПАРА",
+      "title": "Какое слово\nточнее по смыслу?",
+      "heads": [
+        "Производит впечатление",
+        "Даёт результат"
+      ],
+      "rows": [
+        [
+          "эффектный сценический выход",
+          "эффективная методика решения"
+        ],
+        [
+          "эффектная декорация",
+          "эффективный способ обучения"
+        ],
+        [
+          "эффектный жест",
+          "эффективная помощь"
+        ],
+        [
+          "эффектная подача",
+          "эффективное лечение"
+        ]
+      ],
+      "hashtags": [
+        "#русскийязык",
+        "#грамотность"
+      ],
+      "format": "Reels",
+      "status": "approved",
+      "school": false,
+      "visualStyle": "classic-table",
+      "hideFooter": true,
+      "showProgress": false,
+      "storyRepostMode": "full_video",
+      "branding": {
+        "show_handle": false,
+        "show_author_signature": false,
+        "show_services_footer": false
+      },
+      "caption": "Эффектный — производящий впечатление; эффективный — дающий нужный результат. Сопоставьте слова с контекстом: сценический выход бывает эффектным, методика решения — эффективной.",
+      "sourceNote": "Толковые словари русского языка, статьи «эффектный» и «эффективный».",
+      "sources": [
+        "https://gramota.ru/poisk?query=смысловая%20пара"
+      ],
+      "campaignId": "anna-retouch-music-v3-20261031",
+      "assetSelection": {
+        "photoId": "library-bookshelves",
+        "musicId": "chopin-op37-no2",
+        "musicOffsetSeconds": 4.9,
+        "backgroundPosition": "72% 50%"
+      }
+    },
+    {
+      "id": "2027-01-classic-09-practice",
+      "date": "2027-01-03",
+      "scheduledAt": "2027-01-03T16:00:00.000Z",
+      "rubric": "ЕГЭ",
+      "kicker": "СОЮЗ ИЛИ МЕСТОИМЕНИЕ",
+      "title": "Проверяем: можно ли\nубрать «же»?",
+      "heads": [
+        "Так пишут",
+        "А надо"
+      ],
+      "rows": [
+        [
+          "Я тоже отвечу.",
+          "Я также отвечу."
+        ],
+        [
+          "Это то же решение.",
+          "Это то самое решение."
+        ],
+        [
+          "Она тоже заметила.",
+          "Она также заметила."
+        ],
+        [
+          "Выбрали то же место.",
+          "Выбрали то самое место."
+        ]
+      ],
+      "hashtags": [
+        "#русскийязык",
+        "#грамотность"
+      ],
+      "format": "Reels",
+      "status": "approved",
+      "school": false,
+      "visualStyle": "classic-table",
+      "hideFooter": true,
+      "showProgress": false,
+      "storyRepostMode": "full_video",
+      "branding": {
+        "show_handle": false,
+        "show_author_signature": false,
+        "show_services_footer": false
+      },
+      "caption": "«Тоже» можно заменить на «также». В сочетании «то же» частица «же» усиливает указание: то самое место. Подстановка помогает различить написание.",
+      "sourceNote": "Правила русской орфографии и пунктуации, слитное и раздельное написание «тоже/то же».",
+      "sources": [
+        "https://gramota.ru/poisk?query=союз%20или%20местоимение"
+      ],
+      "campaignId": "anna-retouch-music-v3-20261031",
+      "assetSelection": {
+        "photoId": "library-warm",
+        "musicId": "bach-var1-ishizaka",
+        "musicOffsetSeconds": 5.6,
+        "backgroundPosition": "85% 50%"
+      }
+    },
+    {
+      "id": "2027-01-classic-10-practice",
+      "date": "2027-01-04",
+      "scheduledAt": "2027-01-04T07:00:00.000Z",
+      "rubric": "ОГЭ",
+      "kicker": "ПРИЧАСТИЕ В КОНТЕКСТЕ",
+      "title": "Найдите зависимое\nслово",
+      "heads": [
+        "Так пишут",
+        "А надо"
+      ],
+      "rows": [
+        [
+          "непрочитанный учеником текст",
+          "не прочитанный учеником текст"
+        ],
+        [
+          "непроверенная редактором рукопись",
+          "не проверенная редактором рукопись"
+        ],
+        [
+          "работа незакончена",
+          "работа не закончена"
+        ],
+        [
+          "задание невыполнено",
+          "задание не выполнено"
+        ]
+      ],
+      "hashtags": [
+        "#русскийязык",
+        "#грамотность"
+      ],
+      "format": "Reels",
+      "status": "approved",
+      "school": false,
+      "visualStyle": "classic-table",
+      "hideFooter": true,
+      "showProgress": false,
+      "storyRepostMode": "full_video",
+      "branding": {
+        "show_handle": false,
+        "show_author_signature": false,
+        "show_services_footer": false
+      },
+      "caption": "У полного причастия с зависимым словом «не» пишется раздельно: не прочитанный учеником текст. С краткими причастиями «не» также раздельно: работа не закончена, задание не выполнено.",
+      "sourceNote": "Академический справочник по орфографии, раздел «Не с причастиями».",
+      "sources": [
+        "https://gramota.ru/poisk?query=причастие%20в%20контексте"
+      ],
+      "campaignId": "anna-retouch-music-v3-20261031",
+      "assetSelection": {
+        "photoId": "books-pile",
+        "musicId": "chopin-op62-no1",
+        "musicOffsetSeconds": 6.3,
+        "backgroundPosition": "50% 50%"
+      }
+    },
+    {
+      "id": "2027-01-classic-11-practice",
+      "date": "2027-01-04",
+      "scheduledAt": "2027-01-04T11:00:00.000Z",
+      "rubric": "Грамотность",
+      "kicker": "УДАРЕНИЕ В СЛОВЕ",
+      "title": "Поставьте ударение\nи сверьте словарь",
+      "heads": [
+        "Так пишут",
+        "А надо"
+      ],
+      "rows": [
+        [
+          "бАловать",
+          "баловАть"
+        ],
+        [
+          "шарфЫ",
+          "шАрфы"
+        ],
+        [
+          "крЕмень",
+          "кремЕнь"
+        ],
+        [
+          "диспАнсер",
+          "диспансЕр"
+        ]
+      ],
+      "hashtags": [
+        "#русскийязык",
+        "#грамотность"
+      ],
+      "format": "Reels",
+      "status": "approved",
+      "school": false,
+      "visualStyle": "classic-table",
+      "hideFooter": true,
+      "showProgress": false,
+      "storyRepostMode": "full_video",
+      "branding": {
+        "show_handle": false,
+        "show_author_signature": false,
+        "show_services_footer": false
+      },
+      "caption": "Словарная литературная норма: баловАть, шАрфы, кремЕнь, диспансЕр. Ударение сверяем по орфоэпическому словарю; привычное произношение может подводить.",
+      "sourceNote": "Орфоэпический словарь русского языка, статьи «баловать», «шарф», «кремень», «диспансер».",
+      "sources": [
+        "https://gramota.ru/poisk?mode=spravka&query=Шарфы"
+      ],
+      "campaignId": "anna-retouch-music-v3-20261031",
+      "assetSelection": {
+        "photoId": "journal-writing",
+        "musicId": "satie-gymnopedie3",
+        "musicOffsetSeconds": 0,
+        "backgroundPosition": "72% 50%"
+      }
+    },
+    {
+      "id": "2027-01-classic-12-practice",
+      "date": "2027-01-04",
+      "scheduledAt": "2027-01-04T16:00:00.000Z",
+      "rubric": "Олимпиадная разминка",
+      "kicker": "ГЛАГОЛ В КОНТЕКСТЕ",
+      "title": "Представить\nили предоставить?",
+      "heads": [
+        "Ситуация",
+        "Подходящий глагол"
+      ],
+      "rows": [
+        [
+          "Документ — на рассмотрение",
+          "представить"
+        ],
+        [
+          "Доступ к архиву",
+          "предоставить"
+        ],
+        [
+          "Доклад слушателям",
+          "представить"
+        ],
+        [
+          "Слово выступающему",
+          "предоставить"
+        ]
+      ],
+      "hashtags": [
+        "#русскийязык",
+        "#грамотность"
+      ],
+      "format": "Reels",
+      "status": "approved",
+      "school": false,
+      "visualStyle": "classic-table",
+      "hideFooter": true,
+      "showProgress": false,
+      "storyRepostMode": "full_video",
+      "branding": {
+        "show_handle": false,
+        "show_author_signature": false,
+        "show_services_footer": false
+      },
+      "caption": "Представить — предъявить, показать для рассмотрения или познакомить с чем-либо. Предоставить — дать доступ, право или возможность. Сопоставьте задачу с точным значением глагола.",
+      "sourceNote": "Толковые словари русского языка, статьи «представить» и «предоставить»; значения глаголов в контексте.",
+      "sources": [
+        "https://gramota.ru/poisk?query=представить"
+      ],
+      "campaignId": "anna-retouch-music-v3-20261031",
+      "assetSelection": {
+        "photoId": "uppsala-bookshelves",
+        "musicId": "schumann-traumerei",
+        "musicOffsetSeconds": 0.7,
+        "backgroundPosition": "85% 50%"
+      }
+    },
+    {
+      "id": "2027-01-classic-13-practice",
+      "date": "2027-01-05",
+      "scheduledAt": "2027-01-05T07:00:00.000Z",
+      "rubric": "ЕГЭ",
+      "kicker": "НАРЕЧИЕ И СОЧЕТАНИЕ",
+      "title": "Слитно или\nраздельно?",
+      "heads": [
+        "Так пишут",
+        "А надо"
+      ],
+      "rows": [
+        [
+          "с начало перечитать",
+          "сначала перечитать"
+        ],
+        [
+          "сначала главы",
+          "с начала главы"
+        ],
+        [
+          "в начале обсудить",
+          "вначале обсудить"
+        ],
+        [
+          "вначале недели",
+          "в начале недели"
+        ]
+      ],
+      "hashtags": [
+        "#русскийязык",
+        "#грамотность"
+      ],
+      "format": "Reels",
+      "status": "approved",
+      "school": false,
+      "visualStyle": "classic-table",
+      "hideFooter": true,
+      "showProgress": false,
+      "storyRepostMode": "full_video",
+      "branding": {
+        "show_handle": false,
+        "show_author_signature": false,
+        "show_services_footer": false
+      },
+      "caption": "Наречия «сначала» и «вначале» пишутся слитно. Существительное с предлогом сохраняет раздельное написание: с начала главы, в начале недели.",
+      "sourceNote": "Академический орфографический словарь; правила слитного и раздельного написания наречий.",
+      "sources": [
+        "https://gramota.ru/poisk?query=наречие%20и%20сочетание"
+      ],
+      "campaignId": "anna-retouch-music-v3-20261031",
+      "assetSelection": {
+        "photoId": "open-book-plant",
+        "musicId": "mozart40-andante",
+        "musicOffsetSeconds": 1.4,
+        "backgroundPosition": "50% 50%"
+      }
+    },
+    {
+      "id": "2027-01-classic-14-practice",
+      "date": "2027-01-05",
+      "scheduledAt": "2027-01-05T11:00:00.000Z",
+      "rubric": "ОГЭ",
+      "kicker": "ПОСЛЕ СОБЫТИЯ",
+      "title": "Какая форма\nпосле «по»?",
+      "heads": [
+        "Так пишут",
+        "А надо"
+      ],
+      "rows": [
+        [
+          "по прибытию состава",
+          "по прибытии состава"
+        ],
+        [
+          "по окончанию лекции",
+          "по окончании лекции"
+        ],
+        [
+          "по завершению семинара",
+          "по завершении семинара"
+        ],
+        [
+          "по возвращению домой",
+          "по возвращении домой"
+        ]
+      ],
+      "hashtags": [
+        "#русскийязык",
+        "#грамотность"
+      ],
+      "format": "Reels",
+      "status": "approved",
+      "school": false,
+      "visualStyle": "classic-table",
+      "hideFooter": true,
+      "showProgress": false,
+      "storyRepostMode": "full_video",
+      "branding": {
+        "show_handle": false,
+        "show_author_signature": false,
+        "show_services_footer": false
+      },
+      "caption": "В значении «после» предлог «по» требует предложного падежа: по прибытии, по окончании, по завершении. Форма «по прибытию» не подходит к этому значению.",
+      "sourceNote": "Академическая грамматика русского языка, управление производных предлогов «по окончании/прибытии».",
+      "sources": [
+        "https://gramota.ru/poisk?query=по%20прибытии"
+      ],
+      "campaignId": "anna-retouch-music-v3-20261031",
+      "assetSelection": {
+        "photoId": "desk-books-laptop",
+        "musicId": "schubert-d784-andante",
+        "musicOffsetSeconds": 2.1,
+        "backgroundPosition": "72% 50%"
+      }
+    },
+    {
+      "id": "2027-01-classic-15-practice",
+      "date": "2027-01-05",
+      "scheduledAt": "2027-01-05T16:00:00.000Z",
+      "rubric": "Грамотность",
+      "kicker": "ВО МНОЖЕСТВЕННОМ ЧИСЛЕ",
+      "title": "Как образовать\nформу?",
+      "heads": [
+        "Так пишут",
+        "А надо"
+      ],
+      "rows": [
+        [
+          "пара ботинка",
+          "пара ботинок"
+        ],
+        [
+          "несколько чулков",
+          "несколько чулок"
+        ],
+        [
+          "нет местов",
+          "нет мест"
+        ],
+        [
+          "пара носок",
+          "пара носков"
+        ]
+      ],
+      "hashtags": [
+        "#русскийязык",
+        "#грамотность"
+      ],
+      "format": "Reels",
+      "status": "approved",
+      "school": false,
+      "visualStyle": "classic-table",
+      "hideFooter": true,
+      "showProgress": false,
+      "storyRepostMode": "full_video",
+      "branding": {
+        "show_handle": false,
+        "show_author_signature": false,
+        "show_services_footer": false
+      },
+      "caption": "После слова «пара» употребляется родительный падеж множественного числа. Формы в примерах проверяются по орфографическому словарю; произношение может подталкивать к ошибке.",
+      "sourceNote": "Русский орфографический словарь РАН; портал «Грамота.ру».",
+      "sources": [
+        "https://gramota.ru/poisk?query=во%20множественном%20числе"
+      ],
+      "campaignId": "anna-retouch-music-v3-20261031",
+      "assetSelection": {
+        "photoId": "blank-books-table",
+        "musicId": "chopin-op37-no2",
+        "musicOffsetSeconds": 2.8,
+        "backgroundPosition": "85% 50%"
+      }
+    },
+    {
+      "id": "2027-01-classic-16-practice",
+      "date": "2027-01-06",
+      "scheduledAt": "2027-01-06T07:00:00.000Z",
+      "rubric": "Олимпиадная разминка",
+      "kicker": "ОДИН ПРЕДЛОГ — РАЗНЫЕ СМЫСЛЫ",
+      "title": "Составьте пару\nс «в виду»",
+      "heads": [
+        "Так пишут",
+        "А надо"
+      ],
+      "rows": [
+        [
+          "иметь ввиду",
+          "иметь в виду"
+        ],
+        [
+          "остаться ввиду берега",
+          "остаться в виду берега"
+        ],
+        [
+          "оказаться в виду шторма",
+          "оказаться ввиду шторма"
+        ],
+        [
+          "иметь ввиду ответ",
+          "иметь в виду ответ"
+        ]
+      ],
+      "hashtags": [
+        "#русскийязык",
+        "#грамотность"
+      ],
+      "format": "Reels",
+      "status": "approved",
+      "school": false,
+      "visualStyle": "classic-table",
+      "hideFooter": true,
+      "showProgress": false,
+      "storyRepostMode": "full_video",
+      "branding": {
+        "show_handle": false,
+        "show_author_signature": false,
+        "show_services_footer": false
+      },
+      "caption": "«Иметь в виду» — устойчивое сочетание, пишется раздельно. «Ввиду» слитно употребляется в значении причины: ввиду шторма.",
+      "sourceNote": "Академический орфографический словарь; фразеологический словарь русского языка.",
+      "sources": [
+        "https://gramota.ru/poisk?query=один%20предлог%20—%20разные%20смыслы"
+      ],
+      "campaignId": "anna-retouch-music-v3-20261031",
+      "assetSelection": {
+        "photoId": "library-bookshelves",
+        "musicId": "bach-var1-ishizaka",
+        "musicOffsetSeconds": 3.5,
+        "backgroundPosition": "50% 50%"
+      }
+    },
+    {
+      "id": "2027-01-classic-17-practice",
+      "date": "2027-01-06",
+      "scheduledAt": "2027-01-06T11:00:00.000Z",
+      "rubric": "ЕГЭ",
+      "kicker": "Н ИЛИ НН",
+      "title": "Проверьте состав\nслова",
+      "heads": [
+        "Так пишут",
+        "А надо"
+      ],
+      "rows": [
+        [
+          "жаренная рыба",
+          "жареная рыба"
+        ],
+        [
+          "жареная на масле рыба",
+          "жаренная на масле рыба"
+        ],
+        [
+          "решеная задача",
+          "решённая задача"
+        ],
+        [
+          "кованная ограда",
+          "кованая ограда"
+        ]
+      ],
+      "hashtags": [
+        "#русскийязык",
+        "#грамотность"
+      ],
+      "format": "Reels",
+      "status": "approved",
+      "school": false,
+      "visualStyle": "classic-table",
+      "hideFooter": true,
+      "showProgress": false,
+      "storyRepostMode": "full_video",
+      "branding": {
+        "show_handle": false,
+        "show_author_signature": false,
+        "show_services_footer": false
+      },
+      "caption": "В отглагольном прилагательном без зависимых слов может быть одна Н: жареная рыба. При зависимом слове образуется причастный оборот и пишется НН: жаренная на масле рыба.",
+      "sourceNote": "Академический справочник по орфографии, раздел «Н и НН в причастиях и отглагольных прилагательных».",
+      "sources": [
+        "https://gramota.ru/poisk?query=н%20или%20нн"
+      ],
+      "campaignId": "anna-retouch-music-v3-20261031",
+      "assetSelection": {
+        "photoId": "library-warm",
+        "musicId": "chopin-op62-no1",
+        "musicOffsetSeconds": 4.2,
+        "backgroundPosition": "72% 50%"
+      }
+    },
+    {
+      "id": "2027-01-classic-18-practice",
+      "date": "2027-01-06",
+      "scheduledAt": "2027-01-06T16:00:00.000Z",
+      "rubric": "ОГЭ",
+      "kicker": "ЗАПЯТАЯ ПРИ ОБРАЩЕНИИ",
+      "title": "К кому обращаются\nв предложении?",
+      "heads": [
+        "Так пишут",
+        "А надо"
+      ],
+      "rows": [
+        [
+          "Анна прочитайте текст.",
+          "Анна, прочитайте текст."
+        ],
+        [
+          "Спасибо Анна за помощь.",
+          "Спасибо, Анна, за помощь."
+        ],
+        [
+          "Доброе утро коллеги!",
+          "Доброе утро, коллеги!"
+        ],
+        [
+          "Дорогая, мама, письмо пришло.",
+          "Дорогая мама, письмо пришло."
+        ]
+      ],
+      "hashtags": [
+        "#русскийязык",
+        "#грамотность"
+      ],
+      "format": "Reels",
+      "status": "approved",
+      "school": false,
+      "visualStyle": "classic-table",
+      "hideFooter": true,
+      "showProgress": false,
+      "storyRepostMode": "full_video",
+      "branding": {
+        "show_handle": false,
+        "show_author_signature": false,
+        "show_services_footer": false
+      },
+      "caption": "Обращение отделяется запятыми. Если определение входит в обращение, между ними запятая не ставится: «Дорогая мама, письмо пришло».",
+      "sourceNote": "Правила русской орфографии и пунктуации, раздел «Знаки препинания при обращениях».",
+      "sources": [
+        "https://gramota.ru/poisk?query=запятая%20при%20обращении"
+      ],
+      "campaignId": "anna-retouch-music-v3-20261031",
+      "assetSelection": {
+        "photoId": "books-pile",
+        "musicId": "satie-gymnopedie3",
+        "musicOffsetSeconds": 4.9,
+        "backgroundPosition": "85% 50%"
+      }
+    },
+    {
+      "id": "2027-01-classic-19-practice",
+      "date": "2027-01-07",
+      "scheduledAt": "2027-01-07T07:00:00.000Z",
+      "rubric": "Грамотность",
+      "kicker": "НАРЕЧИЕ ИЛИ ПРЕДЛОГ",
+      "title": "Когда «на встречу»\nраздельно?",
+      "heads": [
+        "Так пишут",
+        "А надо"
+      ],
+      "rows": [
+        [
+          "идти на встречу ветру",
+          "идти навстречу ветру"
+        ],
+        [
+          "назначить навстречу",
+          "назначить встречу"
+        ],
+        [
+          "пойти навстречу с автором",
+          "пойти на встречу с автором"
+        ],
+        [
+          "выйти навстречу с гостями",
+          "выйти на встречу с гостями"
+        ]
+      ],
+      "hashtags": [
+        "#русскийязык",
+        "#грамотность"
+      ],
+      "format": "Reels",
+      "status": "approved",
+      "school": false,
+      "visualStyle": "classic-table",
+      "hideFooter": true,
+      "showProgress": false,
+      "storyRepostMode": "full_video",
+      "branding": {
+        "show_handle": false,
+        "show_author_signature": false,
+        "show_services_footer": false
+      },
+      "caption": "«Навстречу» слитно — предлог или наречие: идти навстречу ветру, выйти навстречу гостям. «На встречу» раздельно, если имеется в виду событие: пойти на встречу с автором.",
+      "sourceNote": "Академический орфографический словарь, статьи «навстречу» и «встреча».",
+      "sources": [
+        "https://gramota.ru/poisk?query=наречие%20или%20предлог"
+      ],
+      "campaignId": "anna-retouch-music-v3-20261031",
+      "assetSelection": {
+        "photoId": "journal-writing",
+        "musicId": "schumann-traumerei",
+        "musicOffsetSeconds": 5.6,
+        "backgroundPosition": "50% 50%"
+      }
+    },
+    {
+      "id": "2027-01-classic-20-practice",
+      "date": "2027-01-07",
+      "scheduledAt": "2027-01-07T11:00:00.000Z",
+      "rubric": "Олимпиадная разминка",
+      "kicker": "ПРОВЕРЬТЕ УПРАВЛЕНИЕ",
+      "title": "С каким падежом\nсогласуется слово?",
+      "heads": [
+        "Так пишут",
+        "А надо"
+      ],
+      "rows": [
+        [
+          "оплатить за покупку",
+          "оплатить покупку"
+        ],
+        [
+          "заплатить покупку",
+          "заплатить за покупку"
+        ],
+        [
+          "уделить внимание задачу",
+          "уделить внимание задаче"
+        ],
+        [
+          "обратить внимание задаче",
+          "обратить внимание на задачу"
+        ]
+      ],
+      "hashtags": [
+        "#русскийязык",
+        "#грамотность"
+      ],
+      "format": "Reels",
+      "status": "approved",
+      "school": false,
+      "visualStyle": "classic-table",
+      "hideFooter": true,
+      "showProgress": false,
+      "storyRepostMode": "full_video",
+      "branding": {
+        "show_handle": false,
+        "show_author_signature": false,
+        "show_services_footer": false
+      },
+      "caption": "Сравните модели управления: оплатить что?; заплатить за что? Уделить внимание чему?; обратить внимание на что? Предлог меняет конструкцию и падеж.",
+      "sourceNote": "Словарь управления русского языка; словарные статьи глаголов «оплатить», «заплатить», «уделить», «обратить».",
+      "sources": [
+        "https://gramota.ru/poisk?query=проверьте%20управление"
+      ],
+      "campaignId": "anna-retouch-music-v3-20261031",
+      "assetSelection": {
+        "photoId": "uppsala-bookshelves",
+        "musicId": "mozart40-andante",
+        "musicOffsetSeconds": 6.3,
+        "backgroundPosition": "72% 50%"
+      }
+    },
+    {
+      "id": "2027-01-classic-21-practice",
+      "date": "2027-01-07",
+      "scheduledAt": "2027-01-07T16:00:00.000Z",
+      "rubric": "ЕГЭ",
+      "kicker": "ПАДЕЖ ЧИСЛИТЕЛЬНОГО",
+      "title": "Склоняем обе\nчасти",
+      "heads": [
+        "Так пишут",
+        "А надо"
+      ],
+      "rows": [
+        [
+          "к двум тысячи",
+          "к двум тысячам"
+        ],
+        [
+          "с триста рублями",
+          "с тремястами рублями"
+        ],
+        [
+          "около пятиста",
+          "около пятисот"
+        ],
+        [
+          "около четыреста",
+          "около четырёхсот"
+        ]
+      ],
+      "hashtags": [
+        "#русскийязык",
+        "#грамотность"
+      ],
+      "format": "Reels",
+      "status": "approved",
+      "school": false,
+      "visualStyle": "classic-table",
+      "hideFooter": true,
+      "showProgress": false,
+      "storyRepostMode": "full_video",
+      "branding": {
+        "show_handle": false,
+        "show_author_signature": false,
+        "show_services_footer": false
+      },
+      "caption": "В составных количественных числительных склоняются все части. У слова «пятьсот» форма родительного падежа — пятисот.",
+      "sourceNote": "Грамота.ру, словарь числительных; академическая грамматика русского языка.",
+      "sources": [
+        "https://gramota.ru/poisk?query=падеж%20числительного"
+      ],
+      "campaignId": "anna-retouch-music-v3-20261031",
+      "assetSelection": {
+        "photoId": "open-book-plant",
+        "musicId": "schubert-d784-andante",
+        "musicOffsetSeconds": 0,
+        "backgroundPosition": "85% 50%"
+      }
+    },
+    {
+      "id": "2027-01-classic-22-practice",
+      "date": "2027-01-08",
+      "scheduledAt": "2027-01-08T07:00:00.000Z",
+      "rubric": "ОГЭ",
+      "kicker": "ПРОВЕРЯЕМ ГРАНИЦУ",
+      "title": "Где нужна\nзапятая?",
+      "heads": [
+        "Так пишут",
+        "А надо"
+      ],
+      "rows": [
+        [
+          "Когда стемнело мы ушли.",
+          "Когда стемнело, мы ушли."
+        ],
+        [
+          "Мы ушли когда стемнело.",
+          "Мы ушли, когда стемнело."
+        ],
+        [
+          "Я знаю что он придёт.",
+          "Я знаю, что он придёт."
+        ],
+        [
+          "Если будет время мы обсудим.",
+          "Если будет время, мы обсудим."
+        ]
+      ],
+      "hashtags": [
+        "#русскийязык",
+        "#грамотность"
+      ],
+      "format": "Reels",
+      "status": "approved",
+      "school": true,
+      "visualStyle": "classic-table",
+      "hideFooter": true,
+      "showProgress": false,
+      "storyRepostMode": "full_video",
+      "branding": {
+        "show_handle": false,
+        "show_author_signature": false,
+        "show_services_footer": false
+      },
+      "caption": "Придаточная часть отделяется запятой от главной. Если придаточная стоит перед главной, запятая закрывает её; если после — открывает.",
+      "sourceNote": "Правила русской орфографии и пунктуации, раздел «Сложноподчинённое предложение».",
+      "sources": [
+        "https://gramota.ru/poisk?query=проверяем%20границу"
+      ],
+      "campaignId": "anna-retouch-music-v3-20261031",
+      "assetSelection": {
+        "photoId": "desk-books-laptop",
+        "musicId": "chopin-op37-no2",
+        "musicOffsetSeconds": 0.7,
+        "backgroundPosition": "50% 50%"
+      }
+    },
+    {
+      "id": "2027-01-classic-23-practice",
+      "date": "2027-01-08",
+      "scheduledAt": "2027-01-08T11:00:00.000Z",
+      "rubric": "Грамотность",
+      "kicker": "ТОЧНОЕ СЛОВО",
+      "title": "Не спутайте\nпохожие слова",
+      "heads": [
+        "Так пишут",
+        "А надо"
+      ],
+      "rows": [
+        [
+          "адресант письма",
+          "адресат письма"
+        ],
+        [
+          "адресат отправил письмо",
+          "адресант отправил письмо"
+        ],
+        [
+          "эффектная методика",
+          "эффективная методика"
+        ],
+        [
+          "эффективный жест",
+          "эффектный жест"
+        ]
+      ],
+      "hashtags": [
+        "#русскийязык",
+        "#грамотность"
+      ],
+      "format": "Reels",
+      "status": "approved",
+      "school": false,
+      "visualStyle": "classic-table",
+      "hideFooter": true,
+      "showProgress": false,
+      "storyRepostMode": "full_video",
+      "branding": {
+        "show_handle": false,
+        "show_author_signature": false,
+        "show_services_footer": false
+      },
+      "caption": "Адресат получает письмо, адресант отправляет. Эффектный производит впечатление, эффективный помогает достичь результата.",
+      "sourceNote": "Толковые словари русского языка, статьи «адресат», «адресант», «эффектный», «эффективный».",
+      "sources": [
+        "https://gramota.ru/poisk?query=точное%20слово"
+      ],
+      "campaignId": "anna-retouch-music-v3-20261031",
+      "assetSelection": {
+        "photoId": "blank-books-table",
+        "musicId": "bach-var1-ishizaka",
+        "musicOffsetSeconds": 1.4,
+        "backgroundPosition": "72% 50%"
+      }
+    },
+    {
+      "id": "2027-01-classic-24-practice",
+      "date": "2027-01-08",
+      "scheduledAt": "2027-01-08T16:00:00.000Z",
+      "rubric": "Олимпиадная разминка",
+      "kicker": "ПРОВЕРКА ПАРОНИМА",
+      "title": "Выберите форму\nпо смыслу",
+      "heads": [
+        "Так пишут",
+        "А надо"
+      ],
+      "rows": [
+        [
+          "надеть ребёнка",
+          "одеть ребёнка"
+        ],
+        [
+          "одеть варежки",
+          "надеть варежки"
+        ],
+        [
+          "оплатить за поездку",
+          "оплатить поездку"
+        ],
+        [
+          "заплатить поездку",
+          "заплатить за поездку"
+        ]
+      ],
+      "hashtags": [
+        "#русскийязык",
+        "#грамотность"
+      ],
+      "format": "Reels",
+      "status": "approved",
+      "school": false,
+      "visualStyle": "classic-table",
+      "hideFooter": true,
+      "showProgress": false,
+      "storyRepostMode": "full_video",
+      "branding": {
+        "show_handle": false,
+        "show_author_signature": false,
+        "show_services_footer": false
+      },
+      "caption": "Сверьте управление по вопросу: одеть кого? ребёнка; надеть что? пальто. Оплатить что? поездку; заплатить за что? за поездку.",
+      "sourceNote": "Толковые словари русского языка; словарь управления глаголов «одеть», «надеть», «оплатить», «заплатить».",
+      "sources": [
+        "https://gramota.ru/poisk?query=проверка%20паронима"
+      ],
+      "campaignId": "anna-retouch-music-v3-20261031",
+      "assetSelection": {
+        "photoId": "library-bookshelves",
+        "musicId": "chopin-op62-no1",
+        "musicOffsetSeconds": 2.1,
+        "backgroundPosition": "85% 50%"
+      }
     }
   ],
   "account_id": "17841456632615750"
