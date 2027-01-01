@@ -14321,7 +14321,7 @@
         "#грамотность"
       ],
       "format": "Reels",
-      "status": "approved",
+      "status": "published",
       "school": false,
       "visualStyle": "classic-table",
       "hideFooter": true,
@@ -14403,14 +14403,18 @@
         "creationAttempts": 1,
         "lastError": null,
         "version": 1,
-        "phase": "publishing",
-        "updatedAt": "2027-01-01T14:50:47.080Z",
+        "phase": "published",
+        "updatedAt": "2027-01-01T14:50:58.317Z",
         "containerId": "18041646089887754",
         "containerCreatedAt": "2027-01-01T14:50:17.730Z",
         "failedStage": null,
         "readyAt": "2027-01-01T14:50:45.876Z",
-        "publishAttemptedAt": "2027-01-01T14:50:47.080Z"
-      }
+        "publishAttemptedAt": "2027-01-01T14:50:47.080Z",
+        "mediaId": "18087507782416254",
+        "publishedAt": "2027-01-01T14:50:58.317Z"
+      },
+      "publishedMediaId": "18087507782416254",
+      "publishedAt": "2027-01-01T14:50:58.317Z"
     },
     {
       "id": "2027-01-classic-02-practice",
