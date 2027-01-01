@@ -14549,7 +14549,24 @@
         "publishedAt": "2027-01-01T15:06:23.325Z"
       },
       "publishedMediaId": "18131708482912228",
-      "publishedAt": "2027-01-01T15:06:23.325Z"
+      "publishedAt": "2027-01-01T15:06:24.461Z",
+      "storyRepost": {
+        "version": 1,
+        "feedMediaId": "18131708482912228",
+        "status": "pending",
+        "items": [
+          {
+            "index": 1,
+            "url": "https://raw.githubusercontent.com/zairush8877-sys/repetitor/main/content/reposts/2027-01-classic-02-practice-full.mp4",
+            "sha256": "053c35f4efff4900c24b6362fd5d6345142d0b10627cf08eb7dd5cf188961dd3",
+            "mediaType": "VIDEO",
+            "mimeType": "video/mp4",
+            "status": "pending",
+            "attempts": 0
+          }
+        ],
+        "sourceKey": "e0c0b887e0d5b045c272815df9c489895255824837ef03456c416295fd286374"
+      }
     },
     {
       "id": "2027-01-classic-03-practice",
