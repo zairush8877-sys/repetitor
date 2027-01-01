@@ -14563,7 +14563,8 @@
             "mimeType": "video/mp4",
             "status": "preparing",
             "attempts": 1,
-            "attemptedAt": "2027-01-01T15:06:25.745Z"
+            "attemptedAt": "2027-01-01T15:06:25.745Z",
+            "containerId": "18041647463887754"
           }
         ],
         "sourceKey": "e0c0b887e0d5b045c272815df9c489895255824837ef03456c416295fd286374"
