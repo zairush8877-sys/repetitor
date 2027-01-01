@@ -14426,8 +14426,9 @@
             "sha256": "1dcecc5b3ad79d09cf6d0e6bfa6b7ad8971fc891e251661f8caff09aed4776a5",
             "mediaType": "VIDEO",
             "mimeType": "video/mp4",
-            "status": "pending",
-            "attempts": 0
+            "status": "preparing",
+            "attempts": 1,
+            "attemptedAt": "2027-01-01T14:51:00.468Z"
           }
         ],
         "sourceKey": "a1bdeab486850ea922ad54190ab0aba130ad8d2add4b60b84a2c3019801e787a"
