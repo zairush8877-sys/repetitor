@@ -14403,8 +14403,11 @@
         "creationAttempts": 1,
         "lastError": null,
         "version": 1,
-        "phase": "container",
-        "updatedAt": "2027-01-01T14:50:14.817Z"
+        "phase": "preparing",
+        "updatedAt": "2027-01-01T14:50:17.730Z",
+        "containerId": "18041646089887754",
+        "containerCreatedAt": "2027-01-01T14:50:17.730Z",
+        "failedStage": null
       }
     },
     {
