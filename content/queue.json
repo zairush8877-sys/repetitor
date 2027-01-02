@@ -14761,7 +14761,7 @@
       "storyRepost": {
         "version": 1,
         "feedMediaId": "17967275571271388",
-        "status": "pending",
+        "status": "published",
         "items": [
           {
             "index": 1,
@@ -14769,10 +14769,12 @@
             "sha256": "7b294bb9d0876d9ffd3d5df48ff8cc2e2f29ae8dbbc4116eff717f6368fad96e",
             "mediaType": "VIDEO",
             "mimeType": "video/mp4",
-            "status": "publishing",
+            "status": "published",
             "attempts": 1,
             "attemptedAt": "2027-01-02T13:29:35.133Z",
-            "containerId": "18041755799887754"
+            "containerId": "18041755799887754",
+            "publishedMediaId": "18142624363641183",
+            "publishedAt": "2027-01-02T13:30:10.910Z"
           }
         ],
         "sourceKey": "981377ff601c6169d262f1248c406b3a70b3615993b6cbe43cdd6c5f53c11f57"
