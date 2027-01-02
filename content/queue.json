@@ -14896,8 +14896,11 @@
         "creationAttempts": 1,
         "lastError": null,
         "version": 1,
-        "phase": "container",
-        "updatedAt": "2027-01-02T13:52:18.874Z"
+        "phase": "preparing",
+        "updatedAt": "2027-01-02T13:52:21.064Z",
+        "containerId": "18041757620887754",
+        "containerCreatedAt": "2027-01-02T13:52:21.064Z",
+        "failedStage": null
       }
     },
     {
