@@ -14897,10 +14897,11 @@
         "lastError": null,
         "version": 1,
         "phase": "preparing",
-        "updatedAt": "2027-01-02T13:52:21.064Z",
+        "updatedAt": "2027-01-02T13:52:57.723Z",
         "containerId": "18041757620887754",
         "containerCreatedAt": "2027-01-02T13:52:21.064Z",
-        "failedStage": null
+        "failedStage": null,
+        "readyAt": "2027-01-02T13:52:57.723Z"
       }
     },
     {
