@@ -14769,7 +14769,7 @@
             "sha256": "7b294bb9d0876d9ffd3d5df48ff8cc2e2f29ae8dbbc4116eff717f6368fad96e",
             "mediaType": "VIDEO",
             "mimeType": "video/mp4",
-            "status": "preparing",
+            "status": "publishing",
             "attempts": 1,
             "attemptedAt": "2027-01-02T13:29:35.133Z",
             "containerId": "18041755799887754"
